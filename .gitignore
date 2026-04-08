@@ -1,0 +1,27 @@
+# Arduino / PlatformIO
+.pio/
+*.hex
+*.elf
+
+# IDEs
+.vscode/
+
+# Hardware (KiCad)
+*.kicad_prl
+*.kicad_pro
+*-backups/
+fp-info-cache/
+*-bak
+
+# Software Build
+sw/obj/
+#sw/dist/
+sw/*.ihx
+sw/*.rel
+sw/*.lst
+sw/*.sym
+sw/*.asm
+sw/*.map
+sw/*.noi
+sw/*.lk
+sw/*.cdb
